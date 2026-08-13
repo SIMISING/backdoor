@@ -1,0 +1,6 @@
+build/*
+db/*
+logs/*
+docs/해야할것.txt
+c2_agent
+c2_server
